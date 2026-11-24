@@ -14,6 +14,15 @@ Welcome to my personal playground 👇
 
 Each app is a small experiment, a challenge, or a curiosity brought to life.
 
+## 🌸 Bloom · Coming soon
+> Build routines. Break habits.
+
+Set a target for habits to build or a limit for habits to reduce. Log from iPhone, iPad, Mac, widgets, or Siri. Your streak follows your goal period, and your Garden keeps the badges you earn.
+
+[Support](https://nikano1991.github.io/apps-portfolio/bloom/) · [Privacy Policy](https://nikano1991.github.io/apps-portfolio/bloom/privacy-policy.html) · [Terms of Use](https://nikano1991.github.io/apps-portfolio/bloom/terms.html)
+
+---
+
 ## 🚶‍♂️ El Pelegrí  
 > Cada pas compta
 
